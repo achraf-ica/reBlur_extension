@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>reBlur</title>
+  <style>
+    body {
+      width: 220px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      border-radius: 8px;
+    }
+
+    #on { background: #16a34a; color: white; }
+    #off { background: #dc2626; color: white; }
+  </style>
+</head>
+<body>
+  <h2>reBlur</h2>
+
+  <button id="on">Blur ON</button>
+  <button id="off">Blur OFF</button>
+  <button id="ai">Start AI</button>
+
+  <div id="qr-container" style="text-align: center; margin-top: 15px; display: none;">
+    <p style="font-size: 13px; margin-bottom: 5px; color: #ccc;">Scan to pair device:</p>
+    <div id="qr-code" style="display: inline-block; background: white; padding: 5px; border-radius: 5px;"></div>
+  </div>
+
+  <script src="qrcode.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

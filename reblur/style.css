@@ -1,0 +1,11 @@
+#reblur-overlay {
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    background: rgba(0, 0, 0, 0.15);
+    pointer-events: none;
+    z-index: 999999;
+    display: none;
+    border-radius: 6px;
+  }
